@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+logs/
+
+# Claude Code (optional - uncomment to exclude from git)
+# .claude/
+
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+
+# Secrets and config
+.env.local
+.env.*.local
+secrets.json
+credentials.json
